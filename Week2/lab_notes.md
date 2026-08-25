@@ -31,7 +31,7 @@ Part 1 – Windows Server VM
 4. Applicable notices and license terms screen — reviewed the Microsoft Software License Terms and diagnostic data notice, checked "I accept the Microsoft Software License Terms," and clicked Next.
 5. Installation type screen — selected "Custom: Install Windows only (advanced)".
 6. Disk selection screen — installed to the 50 GB unallocated drive (created new partition automatically).
-7. Set Administrator password screen — entered password matching lab requirements (p@ssw0rd123).
+7. Set Administrator password screen — entered password matching lab requirements (P@ssw0rd123).
 8. First login — logged in as Administrator, confirmed desktop loaded successfully.
 
 1.3 Login Credentials
@@ -63,7 +63,7 @@ Part 2 – Ubuntu Server VM
 Your name: admin
 Your server's name: ubuntu-server
 Pick a username: ubuntuadmin (used instead of admin since Ubuntu reserves that username by default)
-Password: set and confirmed (P@ssw0rd123) 
+Password: set and confirmed (p@ssw0rd123) 
 5. SSH Setup screen — checked "Install OpenSSH server" so the Ubuntu VM would be reachable via SSH for later labs.
 
 2.3 Login Credentials
